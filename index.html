@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Privacy Policy / Política de Privacidad for the SmartShift Android app (com.smartshift)." />
+  <title>Privacy Policy — SmartShift</title>
+  <style>
+    :root {
+      --bg: #f5f7fa;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --btn-bg: #e9eef5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #e2e8f0;
+        --muted: #94a3b8;
+        --border: #334155;
+        --accent: #60a5fa;
+        --accent-hover: #93c5fd;
+        --accent-soft: #172554;
+        --btn-bg: #334155;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .brand {
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .brand span {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 400;
+      color: var(--muted);
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--btn-bg);
+      padding: 4px;
+      border-radius: 10px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--text);
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      .lang-btn.active { color: #0f172a; }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 24px;
+      margin-bottom: 20px;
+    }
+    html.js-enabled .lang-section { display: none; }
+    html.js-enabled .lang-section.active { display: block; }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.65rem;
+      line-height: 1.3;
+    }
+    .meta {
+      margin: 0 0 20px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    h2 {
+      margin: 26px 0 8px;
+      font-size: 1.12rem;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    p { margin: 0 0 12px; }
+    ul {
+      margin: 8px 0 14px;
+      padding-left: 22px;
+    }
+    li { margin-bottom: 7px; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-word;
+    }
+    a:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+    .contact-box {
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-top: 10px;
+    }
+    .contact-box p { margin: 4px 0; }
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 12px;
+    }
+    @media (max-width: 600px) {
+      .card { padding: 20px 16px; }
+      h1 { font-size: 1.4rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        SmartShift
+        <span>Package ID: com.smartshift</span>
+      </div>
+      <div class="lang-switch" role="tablist" aria-label="Language selector">
+        <button type="button" class="lang-btn active" id="btn-en" onclick="setLang('en', true)" role="tab" aria-selected="true">English</button>
+        <button type="button" class="lang-btn" id="btn-es" onclick="setLang('es', true)" role="tab" aria-selected="false">Español</button>
+      </div>
+    </div>
+
+    <main>
+      <article class="card lang-section active" id="sec-en" lang="en">
+        <h1>Privacy Policy — SmartShift</h1>
+        <p class="meta">Last updated: December 25, 2026</p>
+
+        <p>This Privacy Policy explains how <strong>SmartShift</strong> (package ID: <code>com.smartshift</code>), developed by <strong>Hamid Sefiani</strong> ("Developer", "we", "us"), handles information when you use the SmartShift Android application ("the App").</p>
+        <p>By downloading or using the App, you agree to the practices described in this Privacy Policy.</p>
+
+        <h2>1. Information Stored Locally on Your Device</h2>
+        <p>SmartShift is designed to help you track work shifts, schedules, breaks, and attendance records. Data you enter in the App (such as shift times, breaks, schedules, notes, saved workplace settings, and preferences) is stored locally on your device. The Developer does not operate a personal backend server to collect, upload, or read your shift logs.</p>
+
+        <h2>2. Advertising, Network Access, and Third-Party Services (Google AdMob)</h2>
+        <p>The App uses Internet and network state permissions to check connectivity and display advertisements provided by <strong>Google AdMob</strong>. Even though the Developer does not directly collect your personal information, Google AdMob and its partners may automatically collect and process certain data through the Google Mobile Ads SDK and Android AdServices APIs (including Advertising ID, Attribution, and Topics APIs) to deliver, measure, and (where permitted by law and consent) personalize ads, detect invalid traffic, and improve ad performance. This data may include:</p>
+        <ul>
+          <li>Your device's Advertising ID (AAID), AdServices signals (such as attribution and topics data), and other device or app identifiers</li>
+          <li>IP address and approximate (coarse) location derived from IP address</li>
+          <li>Device model, operating system version, language, network status, and app diagnostics or crash information</li>
+          <li>Ad interaction data (such as impressions and clicks)</li>
+        </ul>
+        <p>To learn more about how Google collects and processes data, please review Google's policies:</p>
+        <ul>
+          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+          <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use its services</a></li>
+        </ul>
+
+        <h2>3. Device Permissions</h2>
+        <p>Depending on the features you enable, the App may request the following Android permissions:</p>
+        <ul>
+          <li><strong>Location (Approximate, Precise, and Background Location):</strong> Used to support workplace location features within the App (such as saving a work site, checking shift boundaries, or automatic attendance and reminders related to your workplace). If you grant Background Location permission, the App may access your location <strong>even when the App is closed or not in use</strong> in order to support those workplace geofencing features. Location data used for app functionality is processed and stored on your device and is not transmitted to Developer-owned servers. (Note: Approximate location may still be inferred independently by Google AdMob from your IP address.)</li>
+          <li><strong>Calendar (Read and Write Calendar):</strong> Used only when you choose to read from or add work shift schedules and attendance events to your device's calendar. Calendar data stays on your device and is not uploaded to Developer-owned servers.</li>
+          <li><strong>NFC (Near Field Communication):</strong> Used only when you choose to scan an NFC tag or card for shift actions (such as clock-in or clock-out). NFC tag reads are processed locally on your device and are not sent to Developer-owned servers.</li>
+          <li><strong>Microphone, Audio Settings, and Bluetooth Connectivity:</strong> Used only when you choose to enable voice-based shift actions or hands-free operation via connected Bluetooth headphones (including routing audio settings when needed). Audio is used solely to recognize your command and is not saved on Developer-owned servers. If your device uses system speech recognition services provided by Google or your device manufacturer, those services process audio under their own privacy policies.</li>
+          <li><strong>Notifications and Foreground Service:</strong> Used to display shift reminders, active shift-tracking status, and alerts while keeping user-initiated tracking or scheduled tasks running reliably.</li>
+          <li><strong>Technical Permissions (Vibration, Wake Lock, and internal app receiver permissions):</strong> Used strictly for standard device alerts, short-duration processing reliability, and internal app security; they are not used to collect personal information.</li>
+        </ul>
+        <p>You can revoke any optional permission at any time through your Android device's app settings, though disabling a permission may limit the corresponding feature.</p>
+
+        <h2>4. How Information Is Used</h2>
+        <ul>
+          <li>Locally stored shift, calendar, NFC, audio-command, and workplace location data is used inside the App solely to operate requested features and calculate working hours, breaks, balances, and reports for you.</li>
+          <li>Data collected by Google AdMob is used by Google and its advertising partners to display ads, measure performance and attribution, limit ad frequency, prevent fraud, and maintain service security.</li>
+        </ul>
+
+        <h2>5. Data Retention and Deletion</h2>
+        <ul>
+          <li><strong>Local App Data:</strong> Your shift logs and settings remain on your device until you delete them inside the App, clear the App's storage in Android Settings, or uninstall the App.</li>
+          <li><strong>Calendar Events:</strong> Any events written to your device calendar remain there until you edit or remove them in your calendar app (or through the App's controls, if available).</li>
+          <li><strong>Advertising Data:</strong> Data collected by Google AdMob is retained and managed by Google according to its policies. You can reset or delete your Android Advertising ID and manage ad personalization or AdServices privacy controls in your Android device's Privacy / Google Ads settings.</li>
+        </ul>
+
+        <h2>6. Privacy Rights (Andorra, EEA, UK, and International Users)</h2>
+        <p>Depending on where you live (including Andorra, the European Economic Area, or the United Kingdom), applicable data protection laws may grant you rights to access, correct, delete, or restrict the processing of your personal data, object to certain processing, and withdraw consent where processing relies on consent. Where required by law, personalized advertising and related AdServices features may be subject to a consent prompt. Because the Developer does not store your personal data on remote servers, most local data can be deleted directly on your device; for questions regarding data processed by Google AdMob, please also review Google's privacy controls and policies listed above.</p>
+
+        <h2>7. Children's Privacy</h2>
+        <p>SmartShift is intended for general workplace time-tracking and is not directed to children under the age of 13 (or the minimum digital consent age applicable in your country). The Developer does not knowingly collect personal information from children. If you believe a child has provided personal information, please contact us so we can address it promptly.</p>
+
+        <h2>8. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy from time to time to reflect app updates, permission changes, or legal and store requirements. Any updated version will be published at this same URL with a revised "Last updated" date.</p>
+
+        <h2>9. Contact Us</h2>
+        <p>If you have any questions or requests about this Privacy Policy, please contact:</p>
+        <div class="contact-box">
+          <p><strong>Developer:</strong> Hamid Sefiani</p>
+          <p><strong>Country:</strong> Andorra</p>
+          <p><strong>Email:</strong> <a href="mailto:dauod45610@gmail.com">dauod45610@gmail.com</a></p>
+        </div>
+      </article>
+
+      <article class="card lang-section" id="sec-es" lang="es">
+        <h1>Política de Privacidad — SmartShift</h1>
+        <p class="meta">Última actualización: 25 de diciembre de 2026</p>
+
+        <p>Esta Política de Privacidad explica cómo <strong>SmartShift</strong> (identificador de paquete: <code>com.smartshift</code>), desarrollada por <strong>Hamid Sefiani</strong> ("el Desarrollador", "nosotros"), trata la información cuando utilizas la aplicación Android SmartShift ("la Aplicación").</p>
+        <p>Al descargar o utilizar la Aplicación, aceptas las prácticas descritas en esta Política de Privacidad.</p>
+
+        <h2>1. Información almacenada localmente en tu dispositivo</h2>
+        <p>SmartShift está diseñada para ayudarte a registrar turnos de trabajo, horarios, pausas y asistencia. Los datos que introduces en la Aplicación (como horas de entrada y salida, pausas, horarios, notas, ajustes del lugar de trabajo y preferencias) se almacenan localmente en tu dispositivo. El Desarrollador no gestiona servidores propios para recopilar, subir ni consultar tus registros de trabajo.</p>
+
+        <h2>2. Publicidad, acceso a Internet y servicios de terceros (Google AdMob)</h2>
+        <p>La Aplicación utiliza permisos de Internet y estado de red para comprobar la conectividad y mostrar anuncios proporcionados por <strong>Google AdMob</strong>. Aunque el Desarrollador no recopila directamente tu información personal, Google AdMob y sus socios pueden recopilar y tratar automáticamente ciertos datos mediante el SDK de Google Mobile Ads y las API de Android AdServices (incluidos el ID de publicidad, atribución y temas/Topics) para mostrar, medir y (cuando la ley y el consentimiento lo permitan) personalizar anuncios, detectar tráfico no válido y mejorar el rendimiento publicitario. Estos datos pueden incluir:</p>
+        <ul>
+          <li>El ID de publicidad de Android (AAID), señales de AdServices (como datos de atribución y temas) y otros identificadores del dispositivo o de la aplicación</li>
+          <li>La dirección IP y la ubicación aproximada derivada de ella</li>
+          <li>El modelo del dispositivo, la versión del sistema operativo, el idioma, el estado de red y datos de diagnóstico o fallos</li>
+          <li>Datos de interacción con los anuncios (como impresiones y clics)</li>
+        </ul>
+        <p>Para obtener más información sobre cómo Google recopila y trata los datos, consulta sus políticas:</p>
+        <ul>
+          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidad de Google</a></li>
+          <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Cómo utiliza Google la información de sitios web o aplicaciones que utilizan sus servicios</a></li>
+        </ul>
+
+        <h2>3. Permisos del dispositivo</h2>
+        <p>Según las funciones que actives, la Aplicación puede solicitar los siguientes permisos de Android:</p>
+        <ul>
+          <li><strong>Ubicación (aproximada, precisa y en segundo plano):</strong> Se utiliza para las funciones relacionadas con el lugar de trabajo dentro de la Aplicación (por ejemplo, guardar un centro de trabajo, comprobar los límites de turno o automatizar registros y recordatorios laborales). Si concedes el permiso de ubicación en segundo plano, la Aplicación puede acceder a tu ubicación <strong>incluso cuando esté cerrada o no esté en uso</strong> para admitir dichas funciones de geocerca laboral. Los datos de ubicación usados por la Aplicación se procesan y guardan en tu dispositivo y no se envían a servidores del Desarrollador. (Ten en cuenta que Google AdMob puede deducir independientemente una ubicación aproximada a partir de tu dirección IP.)</li>
+          <li><strong>Calendario (lectura y escritura):</strong> Se utiliza únicamente cuando decides leer o añadir turnos y eventos de asistencia en el calendario de tu dispositivo. Los datos del calendario permanecen en tu dispositivo y no se suben a servidores del Desarrollador.</li>
+          <li><strong>NFC (comunicación de campo cercano):</strong> Se utiliza únicamente cuando decides escanear una etiqueta o tarjeta NFC para acciones de turno (como fichar la entrada o la salida). Las lecturas NFC se procesan localmente en tu dispositivo y no se envían a servidores del Desarrollador.</li>
+          <li><strong>Micrófono, ajustes de audio y conectividad Bluetooth:</strong> Se utilizan únicamente cuando decides activar acciones por voz o el uso con auriculares Bluetooth conectados (incluyendo el enrutamiento de audio cuando sea necesario). El audio se emplea únicamente para reconocer tu comando y no se guarda en servidores del Desarrollador. Si el dispositivo usa servicios de reconocimiento de voz del sistema (de Google o del fabricante), dichos servicios procesan el audio según sus propias políticas de privacidad.</li>
+          <li><strong>Notificaciones y servicio en primer plano:</strong> Se utilizan para mostrar recordatorios de turno, el estado de seguimiento activo y alertas, manteniendo en funcionamiento de forma fiable las tareas iniciadas por el usuario.</li>
+          <li><strong>Permisos técnicos (vibración, bloqueo de activación y permisos internos de receptores):</strong> Se utilizan estrictamente para alertas estándar del dispositivo, fiabilidad de procesos breves y seguridad interna de la aplicación; no se usan para recopilar información personal.</li>
+        </ul>
+        <p>Puedes revocar cualquier permiso opcional en cualquier momento desde los ajustes de aplicaciones de Android, aunque desactivar un permiso puede limitar la función correspondiente.</p>
+
+        <h2>4. Cómo se utiliza la información</h2>
+        <ul>
+          <li>Los datos de turnos, calendario, NFC, comandos de voz y ubicación laboral almacenados localmente se usan únicamente dentro de la Aplicación para ejecutar las funciones solicitadas y calcular horas trabajadas, pausas, saldos e informes para ti.</li>
+          <li>Los datos recopilados por Google AdMob son utilizados por Google y sus socios publicitarios para mostrar anuncios, medir rendimiento y atribución, limitar la frecuencia, prevenir fraudes y mantener la seguridad del servicio.</li>
+        </ul>
+
+        <h2>5. Conservación y eliminación de datos</h2>
+        <ul>
+          <li><strong>Datos locales de la Aplicación:</strong> Tus registros de turnos y ajustes permanecen en tu dispositivo hasta que los elimines dentro de la Aplicación, borres el almacenamiento desde los ajustes de Android o desinstales la Aplicación.</li>
+          <li><strong>Eventos del calendario:</strong> Los eventos añadidos al calendario de tu dispositivo permanecen allí hasta que los edites o elimines desde tu aplicación de calendario (o mediante los controles de la propia Aplicación, si están disponibles).</li>
+          <li><strong>Datos publicitarios:</strong> Los datos recopilados por Google AdMob se conservan y gestionan según las políticas de Google. Puedes restablecer o eliminar el ID de publicidad de Android y gestionar la personalización de anuncios o los controles de AdServices desde los ajustes de privacidad o anuncios de Google en tu dispositivo.</li>
+        </ul>
+
+        <h2>6. Derechos de privacidad en Andorra, el Espacio Económico Europeo (EEE), el Reino Unido y otros países</h2>
+        <p>Dependiendo de tu lugar de residencia (incluidos Andorra, el EEE o el Reino Unido), la normativa de protección de datos aplicable puede otorgarte derechos de acceso, rectificación, supresión, limitación u oposición al tratamiento de tus datos personales, así como a retirar el consentimiento cuando proceda. Cuando la ley lo exija, la publicidad personalizada y las funciones relacionadas de AdServices pueden requerir tu consentimiento. Dado que el Desarrollador no almacena tus datos personales en servidores externos, puedes eliminar la mayoría de los datos locales directamente en tu dispositivo; para cuestiones relacionadas con los datos tratados por Google AdMob, consulta también los controles y políticas de Google indicados arriba.</p>
+
+        <h2>7. Privacidad de los menores</h2>
+        <p>SmartShift está pensada para el control general de horarios laborales y no está dirigida a menores de 13 años (o la edad mínima de consentimiento digital aplicable en tu país). El Desarrollador no recopila conscientemente información personal de menores. Si consideras que un menor ha facilitado datos personales, ponte en contacto con nosotros para gestionarlo con prontitud.</p>
+
+        <h2>8. Cambios en esta Política de Privacidad</h2>
+        <p>Podemos actualizar esta Política de Privacidad ocasionalmente para reflejar mejoras en la Aplicación, cambios en permisos o requisitos legales y de la tienda. Cualquier versión actualizada se publicará en esta misma dirección URL con la fecha de "Última actualización" revisada.</p>
+
+        <h2>9. Contacto</h2>
+        <p>Si tienes preguntas o solicitudes sobre esta Política de Privacidad, puedes escribir a:</p>
+        <div class="contact-box">
+          <p><strong>Desarrollador:</strong> Hamid Sefiani</p>
+          <p><strong>País:</strong> Andorra</p>
+          <p><strong>Correo electrónico:</strong> <a href="mailto:dauod45610@gmail.com">dauod45610@gmail.com</a></p>
+        </div>
+      </article>
+    </main>
+
+    <footer>
+      &copy; 2026 SmartShift &mdash; Hamid Sefiani (Andorra)
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      document.documentElement.classList.add('js-enabled');
+      window.setLang = function (lang, updateHash) {
+        var isEs = lang === 'es';
+        document.getElementById('sec-en').classList.toggle('active', !isEs);
+        document.getElementById('sec-es').classList.toggle('active', isEs);
+        document.getElementById('btn-en').classList.toggle('active', !isEs);
+        document.getElementById('btn-es').classList.toggle('active', isEs);
+        document.getElementById('btn-en').setAttribute('aria-selected', String(!isEs));
+        document.getElementById('btn-es').setAttribute('aria-selected', String(isEs));
+        document.documentElement.lang = isEs ? 'es' : 'en';
+        document.title = isEs ? 'Política de Privacidad — SmartShift' : 'Privacy Policy — SmartShift';
+        if (updateHash) {
+          try { history.replaceState(null, '', isEs ? '#es' : '#en'); } catch (e) {}
+        }
+      };
+      var hash = (window.location.hash || '').toLowerCase();
+      if (hash === '#es') {
+        setLang('es', false);
+      } else if (hash === '#en') {
+        setLang('en', false);
+      } else if ((navigator.language || '').toLowerCase().indexOf('es') === 0) {
+        setLang('es', false);
+      } else {
+        setLang('en', false);
+      }
+    })();
+  </script>
+</body>
+</html>
